@@ -1,0 +1,5 @@
+# Built binary and secrets: never commit.
+/mac/clipsyncd
+token
+*.token
+.DS_Store
